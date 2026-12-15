@@ -1,0 +1,44 @@
+.screen {
+    -fx-background-color: #f5f7f9;
+}
+
+.header {
+    -fx-background-color: linear-gradient(to bottom, #f4f4f4, #b3bac4);
+    -fx-padding: 5 10 5 10;
+    -fx-border-color: transparent transparent #7d8590 transparent;
+}
+
+.header .label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.menu-list {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.menu-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-font-size: 22px;
+    -fx-text-fill: #111111;
+    -fx-padding: 6 14 6 14;
+}
+
+.menu-list .list-cell:filled:selected,
+.menu-list:focused .list-cell:filled:selected {
+    -fx-background-color: linear-gradient(to bottom, #5aa2f5, #1b62c9);
+    -fx-text-fill: white;
+}
+
+.now-playing { -fx-padding: 20; }
+.track-title { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-alignment: center; }
+.track-artist { -fx-font-size: 20px; -fx-text-fill: #333333; }
+.track-album { -fx-font-size: 16px; -fx-text-fill: #666666; }
+
+.message {
+    -fx-text-fill: #c0392b;
+    -fx-font-size: 14px;
+    -fx-padding: 4 10 4 10;
+}

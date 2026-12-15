@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<Pane fx:id="root" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ipod.view.PlayerView"
+      prefWidth="522" prefHeight="862" stylesheets="@ipod.css">
+
+    <!-- экран -->
+    <BorderPane styleClass="screen" layoutX="42" layoutY="44" prefWidth="438" prefHeight="334"
+                minWidth="438" minHeight="334" maxWidth="438" maxHeight="334">
+        <top>
+            <HBox styleClass="header" alignment="CENTER_LEFT">
+                <Label fx:id="titleLabel" maxWidth="Infinity" alignment="CENTER" HBox.hgrow="ALWAYS"/>
+                <Label fx:id="playIcon"/>
+            </HBox>
+        </top>
+        <center>
+            <StackPane>
+                <ListView fx:id="menuList" styleClass="menu-list" mouseTransparent="true" focusTraversable="false"/>
+                <VBox fx:id="nowPlayingBox" styleClass="now-playing" alignment="CENTER" spacing="10">
+                    <Label fx:id="trackTitle" styleClass="track-title" wrapText="true"/>
+                    <Label fx:id="trackArtist" styleClass="track-artist"/>
+                    <Label fx:id="trackAlbum" styleClass="track-album"/>
+                    <ProgressBar fx:id="progressBar" prefWidth="360"/>
+                </VBox>
+            </StackPane>
+        </center>
+        <bottom>
+            <Label fx:id="messageLabel" styleClass="message"/>
+        </bottom>
+    </BorderPane>
+</Pane>

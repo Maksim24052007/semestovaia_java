@@ -1,0 +1,7 @@
+[
+  {"artist": "Jetta",                "album": "Single",        "title": "I'd Love to Change the World (Matstubs Remix)", "year": 2022, "file": "jetta_change_the_world.mp3"},
+  {"artist": "Время и Стекло",       "album": "Single",        "title": "Навернопотомучто",                              "year": 2016, "file": "vremya_i_steklo_navernopotomuchto.mp3"},
+  {"artist": "55x55",                "album": "Single",        "title": "Моя машина",                                    "year": 2023, "file": "55x55_moya_moshina.mp3"},
+  {"artist": "Anna Asti",            "album": "Single",        "title": "Царица",                                        "year": 2020, "file": "anna_asti_tsaritsa.mp3"},
+  {"artist": "Slava Marlow",         "album": "Single",        "title": "Ты горишь как огонь 2",                         "year": 2022, "file": "slava_marlow_kak_ogon_2.mp3"}
+]
